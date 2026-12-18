@@ -2,7 +2,7 @@ Aim Cold — NFC Business Card PCB
 Description
 This is a custom NFC business card PCB designed in KiCad 10.0.9 for the Hack Club challenge. When tapped with a smartphone, the onboard NFC chip shares my link, and anyone can also scan the silkscreen QR code to jump straight to my GitHub profile. I went with a bold, gaming-inspired look featuring custom silkscreen artwork on the front and a clean AIMCOLD logo on the back.
 Bill of Materials (BOM)
-Total JLCPCB Cost: 46.26 €
+Total JLCPCB Cost:62,83 €
 Screenshots:
 Schematic
 <img width="1906" height="1218" alt="Screenshot 2026-12-17 204200" src="https://github.com/user-attachments/assets/211b483c-34d9-4f9e-aded-fbc4dbc552d6" />
